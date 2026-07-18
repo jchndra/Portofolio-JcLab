@@ -96,7 +96,7 @@ export default function Experience({ dict }: ExperienceProps) {
                     </span>
                   </div>
                   <div className="flex flex-wrap gap-2 md:gap-3">
-                    {item.technologies.map((tech, i) => (
+                    {item.technologies?.map((tech, i) => (
                       <span
                         key={i}
                         className="px-4 py-1.5 bg-brand-text/5 text-brand-text/80 text-sm font-bold rounded-full border border-brand-text/5 group-hover:border-brand-purple/10 group-hover:bg-brand-purple/5 transition-colors duration-300"

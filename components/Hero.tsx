@@ -50,7 +50,7 @@ export default function Hero({ dict }: HeroProps) {
           </p>
 
           <h1 className="text-5xl md:text-7xl font-black tracking-tight leading-tight text-brand-text">
-            Julio Chandra <span className="text-shimmer">Exanova</span>.
+            Julio<span className="text-shimmer">Chandra</span>.
           </h1>
 
           <p className="text-2xl font-bold text-brand-text/90">{dict.role}</p>
@@ -168,9 +168,10 @@ export default function Hero({ dict }: HeroProps) {
               {/* PERBAIKAN 1: Hapus 'opacity-80' dan 'mix-blend-overlay' agar foto tampil 100% natural */}
               <Image
                 src="/images/hero.jpeg"
-                alt="Julio Chandra"
+                alt="Gambar Hero"
                 fill
                 priority
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                 className="object-cover"
               />
 
@@ -179,8 +180,7 @@ export default function Hero({ dict }: HeroProps) {
 
               <div className="absolute top-10 left-10 text-white">
                 <h2 className="text-3xl font-black tracking-tight">
-                  Julio Chandra{" "}
-                  <span className="text-brand-amber">Exanova</span>
+                  Julio <span className="text-brand-amber">Chandra</span>
                 </h2>
                 <p className="text-base font-bold text-white/80">
                   Fullstack Developer

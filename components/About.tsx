@@ -61,8 +61,11 @@ export default function About({ dict }: AboutProps) {
             </div>
 
             {/* Baris 2: Role */}
-            <span className="bg-brand-mint text-brand-text px-3 py-1 rounded-xl whitespace-nowrap rotate-1 shadow-sm">
-              {dict.role}
+            <span className="bg-green-500 text-white px-4 py-1.5 rounded-md text-xl md:text-2xl font-bold">
+              FULLSTACK DEVELOPER
+            </span>
+            <span className="bg-brand-text/10 text-brand-text px-4 py-1.5 rounded-md text-xl md:text-2xl font-bold">
+              SYSTEM ANALYST
             </span>
           </h2>
 
@@ -78,8 +81,8 @@ export default function About({ dict }: AboutProps) {
           {/* Tombol Container */}
           <div className="pt-2">
             <a
-              href="/CV-DeftValianExanova.pdf"
-              download="CV-DeftValianExanova.pdf"
+              href="/CV-JULIOCHANDR4.pdf"
+              download="CV-JULIOCHANDR4.pdf"
               // fix for button clipping: make horizontal padding responsive (px-6 -> px-8)
               className="inline-flex items-center gap-2 px-6 md:px-8 py-3 md:py-3.5 bg-brand-text text-white font-black rounded-full shadow-md hover:bg-brand-purple hover:shadow-lg hover:-translate-y-1 transition-all duration-300"
             >
