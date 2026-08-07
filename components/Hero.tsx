@@ -50,7 +50,7 @@ export default function Hero({ dict }: HeroProps) {
           </p>
 
           <h1 className="text-5xl md:text-7xl font-black tracking-tight leading-tight text-brand-text">
-            Julio<span className="text-shimmer">Chandra</span>.
+            Julio <span className="text-shimmer"> Chandra</span>.
           </h1>
 
           <p className="text-2xl font-bold text-brand-text/90">{dict.role}</p>
@@ -58,7 +58,7 @@ export default function Hero({ dict }: HeroProps) {
           <div className="flex gap-5 items-center text-brand-text/60">
             <MagneticButton strength={0.5}>
               <a
-                href="https://github.com/exvade"
+                href="https://github.com/jchndra"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-brand-purple transition-colors block"
@@ -75,7 +75,7 @@ export default function Hero({ dict }: HeroProps) {
             </MagneticButton>
             <MagneticButton strength={0.5}>
               <a
-                href="https://instagram.com/dftvln"
+                href="https://instagram.com/liochndr"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-brand-pink transition-colors block"
